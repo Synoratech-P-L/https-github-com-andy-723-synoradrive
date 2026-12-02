@@ -47,6 +47,9 @@ function SecurityPage() {
             <Link to="/demo" className="inline-flex items-center gap-2 rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-glow">
               Book a rooftop walkthrough <ArrowRight className="size-4" />
             </Link>
+            <Link to="/trust" className="inline-flex items-center gap-2 rounded-lg border px-5 py-2.5 text-sm font-semibold transition-colors hover:bg-accent">
+              View our Trust Centre
+            </Link>
             <Link to="/contact" className="inline-flex items-center gap-2 rounded-lg border px-5 py-2.5 text-sm font-semibold transition-colors hover:bg-accent">
               Ask a security question
             </Link>

@@ -19,6 +19,7 @@ import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SecurityRouteImport } from './routes/security'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TrustRouteImport } from './routes/trust'
 import { Route as PlatformIndexRouteImport } from './routes/platform.index'
 import { Route as PlatformComplianceRouteImport } from './routes/platform.compliance'
 import { Route as PlatformCustomerExperienceRouteImport } from './routes/platform.customer-experience'
@@ -78,6 +79,11 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TrustRoute = TrustRouteImport.update({
+  id: '/trust',
+  path: '/trust',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PlatformIndexRoute = PlatformIndexRouteImport.update({
   id: '/platform/',
   path: '/platform/',
@@ -132,6 +138,7 @@ export interface FileRoutesByFullPath {
   '/privacy': typeof PrivacyRoute
   '/security': typeof SecurityRoute
   '/terms': typeof TermsRoute
+  '/trust': typeof TrustRoute
   '/platform/compliance': typeof PlatformComplianceRoute
   '/platform/customer-experience': typeof PlatformCustomerExperienceRoute
   '/platform/operations': typeof PlatformOperationsRoute
@@ -152,6 +159,7 @@ export interface FileRoutesByTo {
   '/privacy': typeof PrivacyRoute
   '/security': typeof SecurityRoute
   '/terms': typeof TermsRoute
+  '/trust': typeof TrustRoute
   '/platform/compliance': typeof PlatformComplianceRoute
   '/platform/customer-experience': typeof PlatformCustomerExperienceRoute
   '/platform/operations': typeof PlatformOperationsRoute
@@ -173,6 +181,7 @@ export interface FileRoutesById {
   '/privacy': typeof PrivacyRoute
   '/security': typeof SecurityRoute
   '/terms': typeof TermsRoute
+  '/trust': typeof TrustRoute
   '/platform/compliance': typeof PlatformComplianceRoute
   '/platform/customer-experience': typeof PlatformCustomerExperienceRoute
   '/platform/operations': typeof PlatformOperationsRoute
@@ -195,6 +204,7 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/security'
     | '/terms'
+    | '/trust'
     | '/platform/compliance'
     | '/platform/customer-experience'
     | '/platform/operations'
@@ -215,6 +225,7 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/security'
     | '/terms'
+    | '/trust'
     | '/platform/compliance'
     | '/platform/customer-experience'
     | '/platform/operations'
@@ -235,6 +246,7 @@ export interface FileRouteTypes {
     | '/privacy'
     | '/security'
     | '/terms'
+    | '/trust'
     | '/platform/compliance'
     | '/platform/customer-experience'
     | '/platform/operations'
@@ -256,6 +268,7 @@ export interface RootRouteChildren {
   PrivacyRoute: typeof PrivacyRoute
   SecurityRoute: typeof SecurityRoute
   TermsRoute: typeof TermsRoute
+  TrustRoute: typeof TrustRoute
   PlatformComplianceRoute: typeof PlatformComplianceRoute
   PlatformCustomerExperienceRoute: typeof PlatformCustomerExperienceRoute
   PlatformOperationsRoute: typeof PlatformOperationsRoute
@@ -338,6 +351,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/trust': {
+      id: '/trust'
+      path: '/trust'
+      fullPath: '/trust'
+      preLoaderRoute: typeof TrustRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/platform/': {
       id: '/platform/'
       path: '/platform'
@@ -408,6 +428,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyRoute: PrivacyRoute,
   SecurityRoute: SecurityRoute,
   TermsRoute: TermsRoute,
+  TrustRoute: TrustRoute,
   PlatformComplianceRoute: PlatformComplianceRoute,
   PlatformCustomerExperienceRoute: PlatformCustomerExperienceRoute,
   PlatformOperationsRoute: PlatformOperationsRoute,
