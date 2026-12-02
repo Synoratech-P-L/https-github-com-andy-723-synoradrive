@@ -82,12 +82,12 @@ export const TRUST_CONTROL_GROUPS: TrustControlGroup[] = [
       },
       {
         name: "Web application firewall",
-        status: "in-progress",
+        status: "in-place",
         detail: "Managed attack rules, IP reputation and sign-in rate limits at the edge.",
       },
       {
         name: "Cloud audit logging and threat detection",
-        status: "in-progress",
+        status: "in-place",
         detail:
           "Tamper-evident AWS activity logs, threat detection and configuration monitoring with alerts.",
       },
@@ -158,7 +158,7 @@ export const TRUST_CONTROL_GROUPS: TrustControlGroup[] = [
       },
       {
         name: "Long-term backups",
-        status: "in-progress",
+        status: "in-place",
         detail: "Monthly backups kept 12 months in a separate backup vault.",
       },
       {
