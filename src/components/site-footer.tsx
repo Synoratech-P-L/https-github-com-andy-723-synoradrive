@@ -24,6 +24,7 @@ const columns = [
   {
     title: "Trust",
     links: [
+      { to: "/trust", label: "Trust Centre" },
       { to: "/security", label: "Security" },
       { to: "/privacy", label: "Privacy Policy" },
       { to: "/terms", label: "Terms of Use and Disclaimer" },
