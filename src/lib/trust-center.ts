@@ -2,7 +2,7 @@
 // only mark a control in place once it is live in production.
 export type ControlStatus = "in-place" | "in-progress" | "planned";
 
-export const TRUST_REVIEWED = "2 December 2026";
+export const TRUST_REVIEWED = "4 December 2026";
 
 export const TRUST_COMPLIANCE: { name: string; status: ControlStatus; detail: string }[] = [
   {
@@ -115,8 +115,9 @@ export const TRUST_CONTROL_GROUPS: TrustControlGroup[] = [
       },
       {
         name: "MFA required for all staff",
-        status: "in-progress",
-        detail: "Making MFA mandatory, starting with administrators.",
+        status: "in-place",
+        detail:
+          "Every staff account must set up an authenticator app before it can use SynoraDrive, and cannot switch it off.",
       },
       {
         name: "Brute-force protection",
