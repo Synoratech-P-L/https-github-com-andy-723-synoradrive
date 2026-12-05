@@ -1,6 +1,6 @@
 ## 1. Who operates this website
 
-This website is operated by Andrew Phan trading as SYNORA TECH (**we**, **us**). SynoraDrive is a working product name.
+This website is operated by Synoratech Pty Ltd trading as SynoraDrive (**we**, **us**).
 
 ## 2. General information only
 

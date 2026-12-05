@@ -15,9 +15,9 @@ import { SITE_URL } from "@/lib/site";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About SynoraDrive and SYNORA TECH" },
+      { title: "About SynoraDrive" },
       { name: "description", content: "An enterprise post-contract platform built to replace manila folders and spreadsheets between contract and delivery." },
-      { property: "og:title", content: "About SynoraDrive and SYNORA TECH" },
+      { property: "og:title", content: "About SynoraDrive" },
       { property: "og:description", content: "An enterprise post-contract platform built to replace manila folders and spreadsheets between contract and delivery." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/about` },
@@ -89,7 +89,7 @@ function AboutPage() {
         <SectionHead
           eyebrow="The founder"
           title="Built by someone who knows the paperwork."
-          body="Andrew Phan founded SYNORA TECH after seeing first-hand how much time Australian dealership teams spend re-keying contracts, chasing updates and waiting on paperwork."
+          body="Andrew Phan founded SynoraDrive after seeing first-hand how much time Australian dealership teams spend re-keying contracts, chasing updates and waiting on paperwork."
         />
         <FounderShowcase />
       </section>

@@ -7,15 +7,15 @@ import { submitContact } from "@/lib/enquiries.functions";
 import { PageHero } from "@/components/marketing";
 import { CheckCircle2 } from "lucide-react";
 
-import { SITE_URL } from "@/lib/site";
+import { LEGAL_ENTITY_LONG, SITE_URL } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact SynoraDrive" },
-      { name: "description", content: "Talk to SYNORA TECH about SynoraDrive: partnerships, security questions, or support for your dealership rooftops." },
+      { name: "description", content: "Talk to SynoraDrive about SynoraDrive: partnerships, security questions, or support for your dealership rooftops." },
       { property: "og:title", content: "Contact SynoraDrive" },
-      { property: "og:description", content: "Talk to SYNORA TECH about SynoraDrive: partnerships, security questions, or support for your dealership rooftops." },
+      { property: "og:description", content: "Talk to SynoraDrive about SynoraDrive: partnerships, security questions, or support for your dealership rooftops." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/contact` },
       { name: "twitter:card", content: "summary_large_image" },
@@ -147,7 +147,7 @@ function ContactPage() {
             </button>
             {sendError && <p role="alert" className="mt-3 text-sm text-destructive">{sendError}</p>}
             <p className="mt-4 text-xs text-muted-foreground">
-              We use the details in this form to respond to your enquiry. If you don't provide the required fields, we may not be able to reply. Your details are handled by Andrew Phan trading as SYNORA TECH and our email provider, which may store data outside Australia. See our <Link to="/privacy" className="underline hover:text-foreground">Privacy Policy</Link> for how to access or correct your information or make a complaint.
+              We use the details in this form to respond to your enquiry. If you don't provide the required fields, we may not be able to reply. Your details are handled by {LEGAL_ENTITY_LONG} and our email provider, which may store data outside Australia. See our <Link to="/privacy" className="underline hover:text-foreground">Privacy Policy</Link> for how to access or correct your information or make a complaint.
             </p>
           </form>
         </div>

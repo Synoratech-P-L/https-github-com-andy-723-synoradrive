@@ -9,9 +9,9 @@ export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
       { title: "Privacy Policy, SynoraDrive" },
-      { name: "description", content: "How SYNORA TECH collects, uses, stores, discloses and protects personal information for the SynoraDrive website and platform." },
+      { name: "description", content: "How SynoraDrive collects, uses, stores, discloses and protects personal information for the SynoraDrive website and platform." },
       { property: "og:title", content: "Privacy Policy, SynoraDrive" },
-      { property: "og:description", content: "How SYNORA TECH handles personal information for the SynoraDrive website and platform." },
+      { property: "og:description", content: "How SynoraDrive handles personal information for the SynoraDrive website and platform." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/privacy` },
       { name: "twitter:card", content: "summary_large_image" },
