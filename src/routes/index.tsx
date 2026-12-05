@@ -53,7 +53,7 @@ const structuredData = JSON.stringify({
       legalName: "Andrew Phan trading as SYNORA TECH",
       identifier: "42 234 662 138",
       url: `${SITE_URL}/`,
-      email: "andrew@synoratech.ai",
+      email: "andrew@synoradrive.com.au",
       address: {
         "@type": "PostalAddress",
         streetAddress: "Suite 1208/530 Little Collins Street",

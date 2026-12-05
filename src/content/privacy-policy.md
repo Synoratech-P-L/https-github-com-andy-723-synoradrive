@@ -2,7 +2,7 @@
 
 This Privacy Policy explains how Andrew Phan, trading as SYNORA TECH (ABN 42 234 662 138) (**we**, **us**), handles personal information in connection with the SynoraDrive website and platform. If a company takes over the business, we will update this policy to name it.
 
-Privacy questions can be sent to andrew@synoratech.ai, or by post to Suite 1208/530 Little Collins Street, Melbourne VICTORIA 3000, AU.
+Privacy questions can be sent to andrew@synoradrive.com.au, or by post to Suite 1208/530 Little Collins Street, Melbourne VICTORIA 3000, AU.
 
 ## 2. What we collect
 
@@ -52,7 +52,7 @@ You can make general enquiries without identifying yourself, but we need contact
 
 ## 13. Access, correction and complaints
 
-You can ask to access or correct personal information we hold about you by emailing andrew@synoratech.ai. We will respond within 30 days. If your information was supplied by a dealership, we may refer your request to that dealership and help it respond.
+You can ask to access or correct personal information we hold about you by emailing andrew@synoradrive.com.au. We will respond within 30 days. If your information was supplied by a dealership, we may refer your request to that dealership and help it respond.
 
 Complaints: contact us first and we will respond within 30 days. If you are not satisfied, you can complain to the Office of the Australian Information Commissioner (www.oaic.gov.au, 1300 363 992).
 

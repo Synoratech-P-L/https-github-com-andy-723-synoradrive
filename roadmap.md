@@ -43,7 +43,7 @@
 - [x] Add a "View assumptions" disclosure beside the illustrative-risk disclaimer listing every input and the exact formula behind each figure; verified on Home and Pricing desktop, phone touch, 49 tests pass, build clean.
 
 ## Open items (blocked on Andrew)
-- [ ] Restore receiving email at andrew@synoratech.ai with the mail provider so enquiry alerts arrive (submissions are stored in Cloud; inbox arrival unverified)
+- [ ] Confirm receiving email at andrew@synoradrive.com.au with the mail provider so enquiry alerts arrive (submissions are stored in Cloud; inbox arrival unverified)
 - [ ] Lawyer review of Privacy Policy, Website Terms and Disclaimer
 - [ ] Staff sign-in destination for the header (Pilot Portal sign-in removed; link still to be chosen)
 - [ ] Product screenshots with dummy data for Home and pillar pages (visual gaps in v4)

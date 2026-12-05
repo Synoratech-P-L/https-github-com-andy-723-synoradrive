@@ -55,4 +55,4 @@ To the extent permitted by law, and subject to section 1 of this Disclaimer, our
 
 ## 11. Contact
 
-Questions about this Disclaimer can be sent to andrew@synoratech.ai.
+Questions about this Disclaimer can be sent to andrew@synoradrive.com.au.

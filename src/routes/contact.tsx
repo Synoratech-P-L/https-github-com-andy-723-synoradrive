@@ -61,7 +61,7 @@ function ContactPage() {
       await send({ data: { ...parsed.data, marketingOptIn: optIn } });
       setSubmitted(true);
     } catch (err) {
-      setSendError(err instanceof Error && err.message.length < 120 ? err.message : "Something went wrong. Please try again or email andrew@synoratech.ai.");
+      setSendError(err instanceof Error && err.message.length < 120 ? err.message : "Something went wrong. Please try again or email andrew@synoradrive.com.au.");
     } finally {
       setSending(false);
     }
@@ -95,7 +95,7 @@ function ContactPage() {
             <div>
               <h2 className="text-lg font-semibold">Direct contact</h2>
               <p className="mt-2 text-sm text-muted-foreground">
-                <a href="mailto:andrew@synoratech.ai" className="underline-offset-4 hover:underline">andrew@synoratech.ai</a>
+                <a href="mailto:andrew@synoradrive.com.au" className="underline-offset-4 hover:underline">andrew@synoradrive.com.au</a>
               </p>
             </div>
             <div>

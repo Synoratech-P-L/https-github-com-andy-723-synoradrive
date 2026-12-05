@@ -4,7 +4,7 @@ import { contactSchema, demoSchema } from "./enquiry-schemas";
 async function notifyOwner(id: string, kind: string, replyTo: string, fields: [string, string | null | undefined][]) {
   try {
     const { sendTemplateEmail } = await import("@/lib/email-templates/send-email");
-    await sendTemplateEmail("enquiry-notification", "andrew@synoratech.ai", {
+    await sendTemplateEmail("enquiry-notification", "andrew@synoradrive.com.au", {
       templateData: { kind, fields: fields.filter(([, v]) => v).map(([label, value]) => ({ label, value })) },
       idempotencyKey: `enquiry-notification-${id}`,
       replyTo,
