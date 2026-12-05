@@ -61,7 +61,7 @@ export function FounderShowcase() {
           <div className="founder-portrait">
     <img
   src={founderPortrait}
-  alt="Andrew Phan, founder of SYNORA TECH"
+  alt="Andrew Phan, founder of SynoraDrive"
   width={640}
   height={640}
   loading="lazy"
@@ -71,7 +71,7 @@ export function FounderShowcase() {
           <div className="founder-nameplate">
             <span className="font-mono text-xs uppercase tracking-[0.25em] text-primary">Founder</span>
             <span className="text-lg font-semibold">Andrew Phan</span>
-            <span className="text-xs text-muted-foreground">SYNORA TECH</span>
+            <span className="text-xs text-muted-foreground">Founder, SynoraDrive</span>
           </div>
         </div>
       </Reveal>

@@ -7,15 +7,15 @@ import { submitContact } from "@/lib/enquiries.functions";
 import { PageHero } from "@/components/marketing";
 import { CheckCircle2 } from "lucide-react";
 
-import { SITE_URL } from "@/lib/site";
+import { LEGAL_ENTITY_LONG, SITE_URL } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact SynoraDrive" },
-      { name: "description", content: "Talk to SYNORA TECH about SynoraDrive: partnerships, security questions, or support for your dealership rooftops." },
+      { name: "description", content: "Talk to SynoraDrive about SynoraDrive: partnerships, security questions, or support for your dealership rooftops." },
       { property: "og:title", content: "Contact SynoraDrive" },
-      { property: "og:description", content: "Talk to SYNORA TECH about SynoraDrive: partnerships, security questions, or support for your dealership rooftops." },
+      { property: "og:description", content: "Talk to SynoraDrive about SynoraDrive: partnerships, security questions, or support for your dealership rooftops." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/contact` },
       { name: "twitter:card", content: "summary_large_image" },
@@ -61,7 +61,7 @@ function ContactPage() {
       await send({ data: { ...parsed.data, marketingOptIn: optIn } });
       setSubmitted(true);
     } catch (err) {
-      setSendError(err instanceof Error && err.message.length < 120 ? err.message : "Something went wrong. Please try again or email andrew@synoratech.ai.");
+      setSendError(err instanceof Error && err.message.length < 120 ? err.message : "Something went wrong. Please try again or email andrew@synoradrive.com.au.");
     } finally {
       setSending(false);
     }
@@ -95,7 +95,7 @@ function ContactPage() {
             <div>
               <h2 className="text-lg font-semibold">Direct contact</h2>
               <p className="mt-2 text-sm text-muted-foreground">
-                <a href="mailto:andrew@synoratech.ai" className="underline-offset-4 hover:underline">andrew@synoratech.ai</a>
+                <a href="mailto:andrew@synoradrive.com.au" className="underline-offset-4 hover:underline">andrew@synoradrive.com.au</a>
               </p>
             </div>
             <div>
@@ -147,7 +147,7 @@ function ContactPage() {
             </button>
             {sendError && <p role="alert" className="mt-3 text-sm text-destructive">{sendError}</p>}
             <p className="mt-4 text-xs text-muted-foreground">
-              We use the details in this form to respond to your enquiry. If you don't provide the required fields, we may not be able to reply. Your details are handled by Andrew Phan trading as SYNORA TECH and our email provider, which may store data outside Australia. See our <Link to="/privacy" className="underline hover:text-foreground">Privacy Policy</Link> for how to access or correct your information or make a complaint.
+              We use the details in this form to respond to your enquiry. If you don't provide the required fields, we may not be able to reply. Your details are handled by {LEGAL_ENTITY_LONG} and our email provider, which may store data outside Australia. See our <Link to="/privacy" className="underline hover:text-foreground">Privacy Policy</Link> for how to access or correct your information or make a complaint.
             </p>
           </form>
         </div>

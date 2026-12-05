@@ -10,7 +10,7 @@ import heroVehicle from "@/assets/hero-vehicle-1600.webp";
 import heroVehicleMobile from "@/assets/hero-vehicle-800.webp";
 import yardImage from "@/assets/dealership-yard-1600.webp";
 import yardImageMobile from "@/assets/dealership-yard-800.webp";
-import { SITE_URL } from "@/lib/site";
+import { COMPANY_ACN, LEGAL_ENTITY, SITE_URL, TRADING_NAME } from "@/lib/site";
 import {
   ArrowRight, ShieldCheck, Cloud, BadgeCheck, Workflow, Gauge, KeyRound, Building2,
 } from "lucide-react";
@@ -49,11 +49,11 @@ const structuredData = JSON.stringify({
     },
     {
       "@type": "Organization",
-      name: "SYNORA TECH",
-      legalName: "Andrew Phan trading as SYNORA TECH",
-      identifier: "42 234 662 138",
+      name: TRADING_NAME,
+      legalName: LEGAL_ENTITY,
+      ...(COMPANY_ACN ? { identifier: COMPANY_ACN } : {}),
       url: `${SITE_URL}/`,
-      email: "andrew@synoratech.ai",
+      email: "andrew@synoradrive.com.au",
       address: {
         "@type": "PostalAddress",
         streetAddress: "Suite 1208/530 Little Collins Street",

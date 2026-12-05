@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { SynoraDriveLogo } from "@/components/synoradrive-logo";
+import { COMPANY_ACN, LEGAL_ENTITY, LEGAL_ENTITY_LONG } from "@/lib/site";
 
 const columns = [
   {
@@ -66,11 +67,11 @@ export function SiteFooter() {
           ))}
         </div>
         <div className="mt-12 border-t pt-6 text-sm text-muted-foreground">
-          SynoraDrive™ is a proprietary software platform of Andrew Phan trading as SYNORA TECH (ABN 42 234 662 138). Primary data hosted on Amazon Web Services, Sydney (Australia). Enterprise Contact:{" "}
-          <a href="mailto:andrew@synoratech.ai" className="inline-flex min-h-11 items-center transition-colors hover:text-foreground">
-            andrew@synoratech.ai
+          SynoraDrive™ is a proprietary software platform of {LEGAL_ENTITY_LONG}{COMPANY_ACN ? ` (ACN ${COMPANY_ACN})` : ""}. Primary data hosted on Amazon Web Services, Sydney (Australia). Enterprise Contact:{" "}
+          <a href="mailto:andrew@synoradrive.com.au" className="inline-flex min-h-11 items-center transition-colors hover:text-foreground">
+            andrew@synoradrive.com.au
           </a>
-          . © 2026 SYNORA TECH. All rights reserved.
+          . © 2026 {LEGAL_ENTITY}. All rights reserved.
         </div>
       </div>
     </footer>

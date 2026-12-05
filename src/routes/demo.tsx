@@ -7,7 +7,7 @@ import { submitDemoRequest } from "@/lib/enquiries.functions";
 import { PageHero } from "@/components/marketing";
 import { CheckCircle2 } from "lucide-react";
 
-import { SITE_URL } from "@/lib/site";
+import { LEGAL_ENTITY_LONG, SITE_URL } from "@/lib/site";
 
 export const Route = createFileRoute("/demo")({
   head: () => ({
@@ -71,7 +71,7 @@ function DemoPage() {
       await send({ data: { ...parsed.data, marketingOptIn: optIn } });
       setSubmitted(true);
     } catch (err) {
-      setSendError(err instanceof Error && err.message.length < 120 ? err.message : "Something went wrong. Please try again or email andrew@synoratech.ai.");
+      setSendError(err instanceof Error && err.message.length < 120 ? err.message : "Something went wrong. Please try again or email andrew@synoradrive.com.au.");
     } finally {
       setSending(false);
     }
@@ -176,7 +176,7 @@ function DemoPage() {
             </button>
             {sendError && <p role="alert" className="mt-3 text-sm text-destructive">{sendError}</p>}
             <p className="mt-4 text-xs text-muted-foreground">
-              We aim to reply within one business day. Andrew Phan trading as SYNORA TECH collects the details in this form to respond to your enquiry and arrange a demo or pilot discussion. If you do not provide the required fields, we may not be able to arrange a demo. We store your details with our service providers, which may store data outside Australia. We won't send you marketing emails without your consent. Our <Link to="/privacy" className="underline hover:text-foreground">Privacy Policy</Link> explains how to access or correct your information and how to complain.
+              We aim to reply within one business day. {LEGAL_ENTITY_LONG} collects the details in this form to respond to your enquiry and arrange a demo or pilot discussion. If you do not provide the required fields, we may not be able to arrange a demo. We store your details with our service providers, which may store data outside Australia. We won't send you marketing emails without your consent. Our <Link to="/privacy" className="underline hover:text-foreground">Privacy Policy</Link> explains how to access or correct your information and how to complain.
             </p>
           </form>
         </div>

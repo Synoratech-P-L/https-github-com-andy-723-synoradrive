@@ -1,4 +1,4 @@
-This Disclaimer applies to the SynoraDrive platform (the **Service**) and the SynoraDrive website. It is provided by Andrew Phan trading as SYNORA TECH (ABN 42 234 662 138) (**we**, **us**). For any customer who signs an agreement with us, it forms part of that agreement (**Terms**). If this Disclaimer and the Terms conflict, the Terms prevail.
+This Disclaimer applies to the SynoraDrive platform (the **Service**) and the SynoraDrive website. It is provided by Synoratech Pty Ltd trading as SynoraDrive (**we**, **us**). For any customer who signs an agreement with us, it forms part of that agreement (**Terms**). If this Disclaimer and the Terms conflict, the Terms prevail.
 
 ## 1. Your rights under the Australian Consumer Law
 
@@ -55,4 +55,4 @@ To the extent permitted by law, and subject to section 1 of this Disclaimer, our
 
 ## 11. Contact
 
-Questions about this Disclaimer can be sent to andrew@synoratech.ai.
+Questions about this Disclaimer can be sent to andrew@synoradrive.com.au.
