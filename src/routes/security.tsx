@@ -23,8 +23,8 @@ export const Route = createFileRoute("/security")({
 
 const controls = [
   { Icon: Cloud, t: "Hosted on AWS in Sydney, data stays in Australia", b: "SynoraDrive runs on Amazon Web Services in the Asia Pacific (Sydney) region. Deal data, documents and backups are stored there. AWS data centres are independently audited against SOC 1, SOC 2, SOC 3 and ISO 27001, and AWS Sydney services are IRAP-assessed for Australian government use." },
-  { Icon: Database, t: "Encryption in transit and at rest", b: "TLS 1.2 or higher for every connection. The database, document storage and job queues are encrypted at rest with AES-256, and application secrets are kept in AWS Secrets Manager, not in code." },
-  { Icon: Network, t: "Private by design", b: "The database and application servers sit in a private AWS network with no public access. The only way in is through the Amazon CloudFront edge, over HTTPS." },
+  { Icon: Database, t: "Encryption in transit and at rest", b: "TLS 1.2 or higher from your browser to our edge and on every call to outside services. The database, document storage and job queues are encrypted at rest with AES-256, and application secrets are kept in AWS Secrets Manager, not in code." },
+  { Icon: Network, t: "Private by design", b: "The database sits in a private AWS network with no internet route, and application servers accept connections only from our internal load balancer. The only way in is through the Amazon CloudFront edge, over HTTPS." },
   { Icon: Lock, t: "Role-based access control", b: "Access by rooftop and role, with Global and Local Admin roles for dealer groups." },
   { Icon: KeyRound, t: "Staff MFA and sign-in protection", b: "Every staff account supports authenticator-app (TOTP) MFA with backup codes. Passwords are hashed with bcrypt, and repeated failed sign-ins lock the account temporarily." },
   { Icon: ShieldCheck, t: "Fail-closed sessions and browser protections", b: "Short-lived sessions that are revoked on password change or deactivation, upload validation and size limits, and a Content Security Policy with HSTS and anti-clickjacking headers." },
