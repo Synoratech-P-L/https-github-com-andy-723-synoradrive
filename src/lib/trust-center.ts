@@ -51,7 +51,8 @@ export const TRUST_CONTROL_GROUPS: TrustControlGroup[] = [
       {
         name: "Encryption in transit",
         status: "in-place",
-        detail: "TLS 1.2 or higher on every connection, with HSTS.",
+        detail:
+          "TLS 1.2 or higher with HSTS from your browser to our edge, and on every call to AWS and third-party services.",
       },
       {
         name: "Encryption at rest",
@@ -62,7 +63,13 @@ export const TRUST_CONTROL_GROUPS: TrustControlGroup[] = [
         name: "Private network",
         status: "in-place",
         detail:
-          "Database and application servers have no public access; traffic enters only through CloudFront.",
+          "The database has no public address, and application servers accept traffic only from our internal load balancer behind CloudFront.",
+      },
+      {
+        name: "Encryption inside the private network",
+        status: "planned",
+        detail:
+          "Extending TLS from our edge to the application servers, which today runs over the AWS network inside our private network.",
       },
       {
         name: "Secrets management",
